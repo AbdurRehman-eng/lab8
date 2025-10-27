@@ -87,14 +87,8 @@ public class FileSearch {
                 // Base case: check if current file matches the search criteria
                 String currentFileName = file.getName();
                 
-                if (caseSensitive) {
-                    if (currentFileName.equals(fileName)) {
-                        results.add(file.getAbsolutePath());
-                    }
-                } else {
-                    if (currentFileName.equalsIgnoreCase(fileName)) {
-                        results.add(file.getAbsolutePath());
-                    }
+                if (matchesSearchCriteria(currentFileName, fileName)) {
+                    results.add(file.getAbsolutePath());
                 }
             }
         }
