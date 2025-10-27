@@ -1,13 +1,13 @@
 # Lab 8: Recursion
 **Software Construction**  
-**Abdullah Ijaz - SE-14-B-465756**
+**Abd Ur Rehman Shafique - SE-14-B-453956**
 
 ## Overview
 This project contains implementations of recursive algorithms for file searching and string permutation generation, along with comprehensive JUnit test suites.
 
 ## Project Structure
 ```
-Lab_8_Abdullah_Ijaz_SE_14_B_465756/
+Lab_8_AbdurRehmanShafique_BESE_14_B/
 ├── src/
 │   ├── main/java/
 │   │   ├── FileSearch.java              # Recursive file search utility
@@ -318,8 +318,8 @@ All tests cover:
 ---
 
 ## Author Information
-- **Name:** Abdullah Ijaz
-- **Roll Number:** SE-14-B-465756
+- **Name:** Abd Ur Rehman Shafique
+- **Roll Number:** SE-14-B-453956
 - **Course:** Software Construction
 - **Lab:** Lab 8 - Recursion
 
@@ -328,5 +328,6 @@ All tests cover:
 ## License
 This project is created for educational purposes as part of the Software Construction course.
 
-#   l a b 8  
- 
+#   l a b 8 
+ 
+ 
